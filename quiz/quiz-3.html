@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Tabel CSS Sederhana - Poliban DigiCraft</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+        }
+
+        th,
+        td {
+            border: 1px solid #cccccc;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #008080;
+            color: white;
+        }
+
+        .harga {
+            text-align: right;
+        }
+
+        .total-label {
+            text-align: right;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- IDENTITAS MAHASISWA (UNTUK SCREENSHOT) -->
+    <p><strong>Nama:</strong> [Nama Mahasiswa]</p>
+    <p><strong>NIM:</strong> [NIM Mahasiswa]</p>
+    <hr>
+
+    <!-- JUDUL RATA TENGAH -->
+    <h2>Daftar Harga Layanan</h2>
+
+    <!-- TABEL DATA DENGAN COLSPAN DI BAGIAN TOTAL -->
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Paket Layanan</th>
+                <th>Kategori</th>
+                <th class="harga">Harga</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Landing Page UMKM</td>
+                <td>Web Development</td>
+                <td class="harga">Rp 1.500.000</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Logo & Branding</td>
+                <td>Graphic Design</td>
+                <td class="harga">Rp 500.000</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Website Bisnis Full</td>
+                <td>Web Development</td>
+                <td class="harga">Rp 3.500.000</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3" class="total-label">Total Biaya</td>
+                <td class="harga"><b>Rp 5.500.000</b></td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+
+</html>
